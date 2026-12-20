@@ -1,6 +1,6 @@
 [submodule "Barzart/MONE"]
-	path = Barzart/MONE
+	path = submodules/Barzart/MONE
 	url = https://github.com/Barzart/MONE
 [submodule "ShouvikNITS/FreeRTOS-Sensor-Aqui"]
-	path = ShouvikNITS/FreeRTOS-Sensor-Aqui
+	path = submodules/ShouvikNITS/FreeRTOS-Sensor-Aqui
 	url = https://github.com/ShouvikNITS/FreeRTOS-Sensor-Aquisition-System
